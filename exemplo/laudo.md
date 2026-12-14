@@ -6,8 +6,8 @@
 
 - **Caso:** Exemplo: incidente na estação WS-FIN-07
 - **Examinador:** (exemplo)
-- **Data da análise:** 11/12/2026 14:07:20 (-03:00) / 17:07:20 UTC
-- **Ferramenta:** triagem 1.0.0 (Linux 6.18.44-fc-v1523 / Python 3.13.18)
+- **Data da análise:** 13/12/2026 23:22:00 (-03:00) / 02:22:00 UTC
+- **Ferramenta:** triagem 1.0.0 (Linux 7.3.6-arch1-2 / Python 3.14.10)
 
 ## 2. Objetivo e quesitos
 

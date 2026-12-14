@@ -2,24 +2,24 @@
   "examinador": "(exemplo)",
   "caso": "Exemplo: incidente na estação WS-FIN-07",
   "ferramenta": "triagem 1.0.0",
-  "sistema": "Linux 6.18.44-fc-v1523 / Python 3.13.18",
+  "sistema": "Linux 7.3.6-arch1-2 / Python 3.14.10",
   "itens": [
     {
       "arquivo": "Security.xml",
       "tamanho_bytes": 68535,
       "sha256_entrada": "542e82d0f899db21afdb49dc5652edb59667bc0b5913699d850824fc62106ff8",
-      "registrado_em_utc": "2026-12-11T17:07:20+00:00",
+      "registrado_em_utc": "2026-12-14T02:22:00+00:00",
       "sha256_saida": "542e82d0f899db21afdb49dc5652edb59667bc0b5913699d850824fc62106ff8",
-      "conferido_em_utc": "2026-12-11T17:07:20+00:00",
+      "conferido_em_utc": "2026-12-14T02:22:00+00:00",
       "integro": true
     },
     {
       "arquivo": "System.xml",
       "tamanho_bytes": 1930,
       "sha256_entrada": "cb931e7993ad444fa36550ec39f9bf86fbd58ac3528473e857eeeaa97fd1c014",
-      "registrado_em_utc": "2026-12-11T17:07:20+00:00",
+      "registrado_em_utc": "2026-12-14T02:22:00+00:00",
       "sha256_saida": "cb931e7993ad444fa36550ec39f9bf86fbd58ac3528473e857eeeaa97fd1c014",
-      "conferido_em_utc": "2026-12-11T17:07:20+00:00",
+      "conferido_em_utc": "2026-12-14T02:22:00+00:00",
       "integro": true
     }
   ]
