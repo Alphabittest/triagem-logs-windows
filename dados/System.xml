@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Events xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <Event>
+    <System>
+      <Provider Name="Service Control Manager" Guid="{555908d1-a6d7-4695-8e1e-26931d2012f4}" />
+      <EventID>7045</EventID>
+      <Version>0</Version>
+      <Level>4</Level>
+      <Task>0</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8080000000000000</Keywords>
+      <TimeCreated SystemTime="2026-11-20T15:20:44.8936765Z" />
+      <EventRecordID>9120</EventRecordID>
+      <Correlation />
+      <Execution ProcessID="712" ThreadID="3267" />
+      <Channel>System</Channel>
+      <Computer>WS-FIN-07.lab.local</Computer>
+      <Security />
+    </System>
+    <EventData>
+      <Data Name="ServiceName">PDFReaderUpdate</Data>
+      <Data Name="ImagePath">"C:\Program Files\PDFReader\updater.exe" /service</Data>
+      <Data Name="ServiceType">user mode service</Data>
+      <Data Name="StartType">demand start</Data>
+      <Data Name="AccountName">LocalSystem</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Service Control Manager" Guid="{555908d1-a6d7-4695-8e1e-26931d2012f4}" />
+      <EventID>7045</EventID>
+      <Version>0</Version>
+      <Level>4</Level>
+      <Task>0</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8080000000000000</Keywords>
+      <TimeCreated SystemTime="2026-11-21T02:22:40.5066827Z" />
+      <EventRecordID>9121</EventRecordID>
+      <Correlation />
+      <Execution ProcessID="712" ThreadID="3617" />
+      <Channel>System</Channel>
+      <Computer>WS-FIN-07.lab.local</Computer>
+      <Security />
+    </System>
+    <EventData>
+      <Data Name="ServiceName">WinUpdateSvc</Data>
+      <Data Name="ImagePath">C:\ProgramData\u.exe</Data>
+      <Data Name="ServiceType">user mode service</Data>
+      <Data Name="StartType">auto start</Data>
+      <Data Name="AccountName">LocalSystem</Data>
+    </EventData>
+  </Event>
+</Events>
